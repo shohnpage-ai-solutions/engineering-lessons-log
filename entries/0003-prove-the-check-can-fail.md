@@ -13,8 +13,8 @@ A passing test feels like confirmation. The only version of the code that could 
 A test counts as a control only if it has been seen to fail on the broken version, and that failure can be reproduced later.
 
 ## How to check it
-- Commit the failing test first and the fix in a second commit, so the earlier commit reruns the failure on demand.
-- Where that is not possible, keep the old behavior as a named reference function that the test calls, or add a switch that injects the fault.
+- Save the failing test first and the fix as a separate saved version of the project (a "commit"), so the earlier version reruns the failure on demand.
+- Where that is not possible, keep the old behavior in a clearly named copy that the test calls, or add a switch that injects the fault.
 - When a report says a test "failed before the fix", it says where that can be seen in the same sentence, or says it cannot be reproduced.
 - A checker is also unproven until you feed it a deliberate fault and watch it object.
 
