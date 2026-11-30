@@ -15,7 +15,7 @@ Treat any code in a brief as source that gets reviewed. A brief for a verifier s
 ## How to check it
 - Prefer a pointer to an existing pattern over a pasted snippet. A pointer cannot drift from the real thing.
 - Reread every verification brief and delete any sentence that asserts a property the verifier is meant to find.
-- Do not carry the original justification into the verification brief, even as background. A rationale is a standard wearing ordinary clothes.
+- Do not carry the original justification into the verification brief, even as background. A stated reason quietly becomes the test the reviewer applies.
 - Ask the verifier to state the standard it judged against. If that standard traces back to the brief, the finding is only consistency and is labelled that way.
 
 ## Related entries
