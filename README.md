@@ -27,7 +27,7 @@ Every entry has the same five parts:
 |---|---|
 | [0002](entries/0002-could-not-look-is-not-found-nothing.md) | Could not look is not the same as found nothing |
 | [0003](entries/0003-prove-the-check-can-fail.md) | Prove the check can fail |
-| [0004](entries/0004-run-the-whole-suite.md) | Verify a shared change with the whole suite |
+| [0004](entries/0004-run-the-whole-suite.md) | Verify a shared change with the whole set of tests |
 
 ### False successes
 | Entry | Lesson |
