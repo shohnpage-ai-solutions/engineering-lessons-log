@@ -8,7 +8,7 @@ Short write-ups of problems caught, how they were found, and the rule adopted af
 
 Most project failures are not dramatic. A report says "done" and it is not. A check passes because it could never fail. A number gets repeated until it sounds true. A handoff leaves out the one thing the next person needed. These are ordinary mistakes made by careful people, and they repeat because the lesson is rarely written down in a form someone else can use.
 
-This log keeps those lessons short and practical. Every entry ends in a rule you can apply and a check you can run.
+This log keeps those lessons short and practical. Every entry contains a rule you can apply and a check you can run.
 
 ## Entry format
 
