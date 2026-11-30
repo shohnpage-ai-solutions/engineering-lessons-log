@@ -1,7 +1,7 @@
 # Entry 0008: A watcher must say what it is watching
 
 - **Theme:** Delivery
-- **Applies to:** engineers, operators, anyone who writes a wait loop
+- **Applies to:** engineers, operators, anyone who writes a script that waits for another job to finish
 
 ## What happened
 A script waited for a build to finish by looking for a process with a certain name. It returned within a second, twice, while the build ran for several more minutes. The build had been started through a shortcut, so its command line never contained the name being searched for. The loop matched nothing and read "nothing" as "finished". A wrong diagnosis was then built on top of that false completion.
@@ -14,9 +14,9 @@ A watcher prints what it is watching for and how many matches it found on its fi
 
 ## How to check it
 - Print the pattern, and print the number of matches on the first poll.
-- Prefer a signal that cannot be renamed away: a process ID recorded at launch, a lock file, the modification time of the output, or the shell's own wait.
+- Prefer a signal that cannot be renamed away: the job's ID number recorded when it started, a marker file the job leaves while it runs, the time the output was last changed, or the command line's own wait command.
 - Test the watcher against a job you know is running before relying on it.
-- Be wary of pattern kills for the same reason. Stop only the processes you started, by the ID you recorded.
+- Be wary of stopping jobs by matching part of their name, for the same reason. Stop only the jobs you started, using the ID you recorded.
 
 ## Related entries
 [0002](0002-could-not-look-is-not-found-nothing.md), [0001](0001-a-success-message-is-not-a-result.md)
