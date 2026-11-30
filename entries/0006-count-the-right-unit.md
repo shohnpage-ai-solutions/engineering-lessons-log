@@ -16,7 +16,7 @@ Before relaying a number, say in one clause what one unit of it is, and confirm 
 - Treat a count taken from a log as a count of lines until shown otherwise.
 - Compare the total of a distribution with the stated size of the sample. If they disagree, the method is counting something else.
 - Use the program's own counter where one exists, and be sure it is not a running tally that is never reset.
-- Sort before collapsing duplicates. Collapsing only neighbouring repeats undercounts.
+- Sort a list before counting repeats. If repeats are only merged when they sit side by side, one item split across several places gets several small counts instead of one large one.
 - Reproducing a number is not the same as verifying the measure behind it.
 
 ## Related entries
