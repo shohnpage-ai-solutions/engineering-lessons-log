@@ -15,7 +15,7 @@ A change to shared code is verified by the whole set of tests, not a hand-picked
 ## How to check it
 - Run the full set of tests and quote its own total line (how many ran, how many passed) in the report, instead of paraphrasing it.
 - Cite the run you actually did. Totals change over time, so never quote a remembered figure.
-- If the full suite is too slow, say which parts were skipped and why, and do not use the word "verified".
+- If the full set of tests is too slow, say which parts were skipped and why, and do not use the word "verified".
 - For shared code, also check each user of it in the configuration that reaches the change, comparing old behavior with new.
 
 ## Related entries

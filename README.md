@@ -58,7 +58,7 @@ Every entry has the same five parts:
 - Look at what was produced, not at what the tool said.
 - "Could not check" and "checked and fine" must look different.
 - A check is only a check if it has been seen to fail.
-- Verify shared changes with the whole suite.
+- Verify shared changes with the whole set of tests.
 - Evidence that something did not happen is not permission for it to happen.
 - Say what one unit of a number is before you quote it.
 - Check first the figure that lets you skip work.
