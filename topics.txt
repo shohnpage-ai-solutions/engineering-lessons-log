@@ -1,0 +1,5 @@
+lessons-learned
+verification
+decision-records
+project-management
+ai
