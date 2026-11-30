@@ -17,7 +17,7 @@ Each project keeps one handoff document that a capable newcomer could act on col
 - Include: what the project is, how it is built, what is done, what is in progress, what is broken, next steps in order, and the decisions that are not obvious, with reasons.
 - Give every figure its source, or the word "estimate". Write "unknown" where the state is unknown.
 - Add a "do not" list for traps already found.
-- Check that the document is tracked in version control. A file that is not tracked does not exist for a fresh copy of the project.
+- Check that the document is saved in the project's version history, not just present on one computer. A file that is not saved there does not exist for a fresh copy of the project.
 
 ## Related entries
 [0010](0010-a-brief-is-source.md)
